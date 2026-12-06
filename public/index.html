@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050b16">
+
+  <title>JARVIS · Evolution 3.0</title>
+
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">
+      J.A.R.V.I.S.
+      <small>PERSONAL INTELLIGENCE SYSTEM · EVOLUTION 03</small>
+    </div>
+
+    <div class="status">
+      <i></i>
+      <span id="connection">VERIFICANDO SERVIDOR</span>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <div class="eyebrow">CENTRAL DE COMANDO</div>
+
+      <h1>
+        EVOLUTION <span>03</span>
+      </h1>
+
+      <p>
+        Assistente pessoal com IA conectável,
+        memória e gestão de tarefas.
+      </p>
+    </section>
+
+    <section class="layout">
+
+      <!-- NÚCLEO CENTRAL -->
+
+      <div class="panel reactor-panel">
+
+        <h2>NÚCLEO</h2>
+
+        <div class="reactor" id="reactor">
+          <div class="orbit"></div>
+          <div class="orbit second"></div>
+          <div class="core"></div>
+        </div>
+
+        <div class="corestate" id="corestate">
+          AGUARDANDO
+        </div>
+
+        <div class="stats">
+
+          <div>
+            <small>MODELO IA</small>
+            <b id="model">Não conectado</b>
+          </div>
+
+          <div>
+            <small>ESTADO</small>
+            <b id="state">Operacional local</b>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CHAT -->
+
+      <div class="panel chat-panel">
+
+        <div class="panelhead">
+          <h2>CONVERSA COM JARVIS</h2>
+          <button class="ghost" id="clearChat">
+            Limpar
+          </button>
+        </div>
+
+        <div id="chat" class="chat">
+
+          <div class="bubble jarvis">
+            <b>JARVIS</b>
+            <p>
+              Olá. Estou inicializado. Configure uma
+              chave de API no servidor para ativar minhas
+              respostas com inteligência artificial.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="composer">
+
+          <input
+            id="message"
+            placeholder="Diga o que precisa..."
+            autocomplete="off"
+          >
+
+          <button id="send">
+            Enviar
+          </button>
+
+        </div>
+
+        <div class="tools">
+
+          <button id="voice">
+            ◉ Falar
+          </button>
+
+          <button id="read">
+            ♪ Ler última resposta
+          </button>
+
+        </div>
+
+        <small class="muted">
+          A voz depende do suporte do navegador.
+          Não há ativação contínua por palavra-chave.
+        </small>
+
+      </div>
+
+      <!-- TAREFAS -->
+
+      <div class="panel">
+
+        <div class="panelhead">
+          <h2>MISSÕES</h2>
+          <span class="count" id="taskCount">0</span>
+        </div>
+
+        <div class="composer">
+
+          <input
+            id="taskText"
+            placeholder="Nova tarefa..."
+          >
+
+          <button id="addTask">
+            +
+          </button>
+
+        </div>
+
+        <div id="tasks" class="items"></div>
+
+      </div>
+
+      <!-- MEMÓRIA -->
+
+      <div class="panel">
+
+        <div class="panelhead">
+          <h2>MEMÓRIA</h2>
+          <span class="count" id="memoryCount">0</span>
+        </div>
+
+        <div class="composer">
+
+          <input
+            id="memoryText"
+            placeholder="Guardar uma informação..."
+          >
+
+          <button id="addMemory">
+            Guardar
+          </button>
+
+        </div>
+
+        <div id="memories" class="items"></div>
+
+        <small class="muted">
+          Memória em RAM nesta versão: reiniciar o servidor
+          apaga os dados. Persistência em banco é uma
+          próxima melhoria.
+        </small>
+
+      </div>
+
+      <!-- DIAGNÓSTICO -->
+
+      <div class="panel wide">
+
+        <h2>DIAGNÓSTICO E SEGURANÇA</h2>
+
+        <div class="diagnostics">
+
+          <div>
+            <small>BACKEND</small>
+            <b id="backend">Verificando</b>
+          </div>
+
+          <div>
+            <small>API DE IA</small>
+            <b id="ai">Verificando</b>
+          </div>
+
+          <div>
+            <small>PERMISSÕES</small>
+            <b>Sem controle externo habilitado</b>
+          </div>
+
+          <div>
+            <small>PROTEÇÃO</small>
+            <b>Chave mantida no servidor</b>
+          </div>
+
+        </div>
+
+        <p class="muted">
+          Este protótipo não controla seu celular,
+          computador, câmera ou casa inteligente.
+          Não executa compras, pagamentos, exclusões
+          externas nem comandos do sistema.
+          A integração dessas ferramentas exige
+          permissões e confirmação explícita.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    JARVIS 3.0 · Aplicação local · Não exponha sua chave de API
+  </footer>
+
+  <script src="/app.js"></script>
+
+</body>
+</html>
